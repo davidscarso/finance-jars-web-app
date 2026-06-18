@@ -3,6 +3,22 @@
   "version": "2.0.0",
   "tasks": [
     {
+      "label": "Run Backend",
+      "type": "shell",
+      "command": "dotnet run --project \"c:\\Users\\david\\source\\repos\\finance-jars-api\\FinanceJarsApi.csproj\"",
+      "options": {
+        "cwd": "c:\\Users\\david\\source\\repos\\finance-jars-api"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "msbuild",
+        "fileLocation": ["absolute"],
+        "pattern": {
+          "regexp": ".*"
+        }
+      }
+    },
+    {
       "type": "npm",
       "script": "start",
       "isBackground": true,
